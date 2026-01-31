@@ -55,6 +55,6 @@ COPY . .
 
 # Build the project using MSBuild
 
-RUN & "C:\BuildTools\MSBuild\Current\Bin\MSBuild.exe" QL.vcxproj /property:Configuration=Release /property:Platform=x64
+RUN & "C:\BuildTools\MSBuild\Current\Bin\MSBuild.exe" ez-crypt.vcxproj /property:Configuration=Release /property:Platform=x64
 
 CMD ["cmd", "/K"]
